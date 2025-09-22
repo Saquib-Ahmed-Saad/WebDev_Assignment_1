@@ -1,0 +1,119 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: #111;
+}
+
+
+body {
+  min-height: 100svh;
+  background-image: url("background.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.wrap {
+  max-width: 880px;
+  margin: 2rem auto;
+  padding: 1.25rem;
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+}
+
+
+.site {
+  text-align: center;
+  padding: 1rem 1rem 0.25rem;
+}
+.foot {
+  text-align: center;
+  padding: 1rem;
+ }
+.tagline {
+  margin: 0.25rem 0 0.75rem;
+  color: #555;
+ }
+
+
+.nav {
+  display: flex;
+   gap: .75rem;
+   justify-content: center;
+    flex-wrap: wrap;
+   }
+
+
+a {
+   color: #0a66c2;
+   text-decoration: none;
+   border-bottom: 1px dashed transparent;
+   transition: color .15s, border-color .15s;
+   }
+a:hover, a:focus {
+  color: purple;
+  border-color: currentColor;
+ }
+
+
+.about {
+  text-align: center;
+}
+
+.headshot { width: 132px;
+  height: 132px;
+  border-radius: 50%;
+   object-fit: cover;
+   display: inline-block;
+  }
+.muted { color: #666; }
+
+
+.table-area {
+  overflow-x: auto;
+}
+table.zebra {
+  border-collapse: collapse;
+  width: 100%;
+}
+table.zebra thead th { text-align: left;
+  padding: .5rem .6rem;
+  background: #f2f5f8;
+  font-weight: 600;
+}
+table.zebra td {
+   padding: .5rem .6rem;
+ }
+table.zebra tbody tr:nth-child(odd) {
+  background: #fff;
+}
+table.zebra tbody tr:nth-child(even) {
+  background: #f8fbff;
+}
+
+
+.grid-2 { display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 1.25rem;
+ }
+
+
+.quote {
+  padding: .9rem 1rem;
+  background: #f7f7fa;
+  border-left: 4px solid #0a66c2;
+  border-radius: 6px;
+  font-style: italic; }
+
+
+.kw {
+  color: #c1121f;
+  font-weight: 700;
+ }
+
+.site-footer {
+text-align: center;
+}
